@@ -1,0 +1,68 @@
+import '../models/product.dart';
+
+final List<Product> productsData = [
+  Product(
+    id: 'p1',
+    name: 'Canon Camera',
+    category: 'Cameras',
+    imageUrl: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800',
+    pricePerDay: 25,
+    description: 'Professional camera suitable for photography, events, and video shooting.',
+  ),
+  Product(
+    id: 'p2',
+    name: 'Sony Camera',
+    category: 'Cameras',
+    imageUrl: 'https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800',
+    pricePerDay: 30,
+    description: 'Compact Sony camera with high image quality and excellent video performance.',
+  ),
+  Product(
+    id: 'p3',
+    name: 'MacBook Pro',
+    category: 'Laptops',
+    imageUrl: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800',
+    pricePerDay: 45,
+    description: 'Powerful laptop for programming, design, editing, and business work.',
+  ),
+  Product(
+    id: 'p4',
+    name: 'Gaming Laptop',
+    category: 'Laptops',
+    imageUrl: 'https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=800',
+    pricePerDay: 40,
+    description: 'High-performance gaming laptop suitable for games and heavy applications.',
+  ),
+  Product(
+    id: 'p5',
+    name: 'DJI Drone',
+    category: 'Drones',
+    imageUrl: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?w=800',
+    pricePerDay: 35,
+    description: 'Drone for aerial photography, travel videos, and professional shots.',
+  ),
+  Product(
+    id: 'p6',
+    name: 'Mini Drone',
+    category: 'Drones',
+    imageUrl: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=800',
+    pricePerDay: 20,
+    description: 'Small and lightweight drone, perfect for beginners and short trips.',
+  ),
+  Product(
+    id: 'p7',
+    name: 'PlayStation 5',
+    category: 'Gaming',
+    imageUrl: 'https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=800',
+    pricePerDay: 30,
+    description: 'Next-generation gaming console with high performance and modern games.',
+  ),
+  Product(
+    id: 'p8',
+    name: 'VR Headset',
+    category: 'Gaming',
+    imageUrl: 'https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?w=800',
+    pricePerDay: 28,
+    description: 'Virtual reality headset for immersive gaming and interactive experiences.',
+  ),
+];
